@@ -1,0 +1,75 @@
+# 来伊份智能招标系统配置文件
+
+# 服务器配置
+server:
+  host: "0.0.0.0"
+  port: 8000
+  debug: true
+
+# AI服务配置
+ai_services:
+  # GPT-4 配置
+  gpt:
+    api_key: "your-openai-api-key-here"
+    model: "gpt-4o-mini"
+    api_base: "https://api.openai.com/v1"
+    timeout: 120
+    max_retries: 3
+  
+  # 豆包配置
+  doubao:
+    api_key: "your-doubao-api-key-here"
+    model: "doubao-pro-32k"
+    api_base: "https://ark.cn-beijing.volces.com/api/v3"
+    timeout: 120
+    max_retries: 3
+  
+  # Nano Banana Pro配置
+  nano_banana:
+    api_key: "your-nano-banana-api-key-here"
+    model: "nano-banana-pro"
+    api_base: "https://api.nanobanana.ai/v1"
+    timeout: 120
+    max_retries: 3
+
+# Tavily搜索配置
+tavily:
+  api_key: "your-tavily-api-key-here"
+  search_depth: "advanced"
+  max_results: 10
+  max_search_rounds: 5
+  timeout: 30
+
+# 文件上传配置
+upload:
+  max_file_size: 10485760  # 10MB
+  allowed_extensions:
+    - pdf
+    - docx
+    - doc
+    - xlsx
+    - xls
+    - txt
+    - jpg
+    - jpeg
+    - png
+    - gif
+  upload_folder: "uploads"
+
+# 数据库配置（如需要）
+database:
+  type: "sqlite"
+  path: "data/laiyifen.db"
+
+# 日志配置
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: "logs/app.log"
+
+# Deep Research Agent配置
+deep_research:
+  max_iterations: 5
+  min_completeness_score: 0.75
+  enable_cache: true
+  cache_ttl: 3600  # 1小时
