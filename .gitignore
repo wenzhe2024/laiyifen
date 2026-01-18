@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+backend/venv/
+venv/
+ENV/
+env/
+*.egg-info/
+dist/
+build/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node.js
+frontend/node_modules/
+frontend/vue-app-new/node_modules/
+node_modules/
+package-lock.json
+frontend/package-lock.json
+*.log
+frontend/vue-app-new/frontend.log
+
+# Temporary files
+backend/scenarios/*/tmp/
+backend/*.pid
+backend/*.log
+*.tmp
+
+# Environment variables
+.env
+.env.local
+
+# Local config files with secrets
+backend/config/config.local.yaml
+
+# Build artifacts
+frontend/vue-app-new/dist/
+frontend/dist/
+
+# Vite cache
+frontend/vue-app-new/node_modules/.vite/
+.vite/
+
+# Test directories
+test_backend/
+test_data/
+test_frontend/
+
+# Scripts
+*.sh
+!backend/scenarios/*/verify.sh
